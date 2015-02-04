@@ -26,6 +26,3 @@ List of possible additional features for the data types and more abstract ideas.
 
 * Constructor that filters out null references.
 * Constructors taking the left or the right value of an Either.
-* Dual method of `hasValue`.
-* Filtering method (like `filter`).
-* Application of the contained value to a given consumer (like `forEach`).
